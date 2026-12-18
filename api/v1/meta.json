@@ -1,0 +1,32 @@
+{
+  "name": "Massachusetts Municipal Voting Record (4-Town Audited Preview)",
+  "schema_version": 1,
+  "status": "audited-preview",
+  "totals": {
+    "towns": 4,
+    "votes": 12114,
+    "boards": 117,
+    "documents": 1819,
+    "contested_votes": 222,
+    "ocr_votes": 3773,
+    "first_date": "2005-05-17",
+    "last_date": "2026-11-16"
+  },
+  "quality_gate": {
+    "address_leaks": 0,
+    "impossible_counts": 0,
+    "ocr_flagged_pct": 100,
+    "verbatim_quote_required": true,
+    "individual_audit": "150 fresh blind rows per town (<=5% 95% CI upper bound)"
+  },
+  "downloads": {
+    "sqlite": {
+      "url": "./downloads/policy_api.sqlite",
+      "bytes": 19742720
+    },
+    "jsonl_gz": {
+      "url": "./downloads/api_votes.jsonl.gz",
+      "bytes": 1399676
+    }
+  }
+}

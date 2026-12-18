@@ -1,0 +1,52 @@
+{
+  "towns": [
+    {
+      "town": "tyngsborough",
+      "town_name": "Tyngsborough",
+      "votes": 6674,
+      "bodies": 29,
+      "contested_votes": 116,
+      "ocr_votes": 196,
+      "first_date": "2005-05-17",
+      "last_date": "2026-11-16",
+      "audit_label": "Individually audited (150-row blind pass)",
+      "scope": "Agenda Center MINUTES, full corpus; Document Center and agendas not read"
+    },
+    {
+      "town": "harwich",
+      "town_name": "Harwich",
+      "votes": 2961,
+      "bodies": 30,
+      "contested_votes": 90,
+      "ocr_votes": 1965,
+      "first_date": "2024-03-20",
+      "last_date": "2026-09-14",
+      "audit_label": "Individually audited (150-row blind pass)",
+      "scope": "CivicClerk MINUTES, full acquired corpus (one March 2024 meeting, then July 2024 to September 2026); agendas and packets not read, nothing before CivicClerk"
+    },
+    {
+      "town": "pittsfield",
+      "town_name": "Pittsfield",
+      "votes": 1702,
+      "bodies": 19,
+      "contested_votes": 7,
+      "ocr_votes": 1536,
+      "first_date": "2024-01-02",
+      "last_date": "2026-10-06",
+      "audit_label": "Individually audited (150-row blind pass)",
+      "scope": "Agenda Center MINUTES, full corpus; Document Center / agendas not read"
+    },
+    {
+      "town": "bedford",
+      "town_name": "Bedford",
+      "votes": 777,
+      "bodies": 34,
+      "contested_votes": 9,
+      "ocr_votes": 76,
+      "first_date": "2021-02-17",
+      "last_date": "2026-09-28",
+      "audit_label": "Individually audited (150-row blind pass)",
+      "scope": "Agenda Center MINUTES, full corpus; Document Center / agendas not read"
+    }
+  ]
+}
